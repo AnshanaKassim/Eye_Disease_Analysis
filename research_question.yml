@@ -1,0 +1,41 @@
+# This file is in YAML format.  You must ensure that the punctuation
+# and whitespace is preserved.  Do NOT use Windows Notepad to edit this
+# file; use a real programming editor like Notepad++ instead.
+
+# Write your group name exactly as it appears on Canvas.
+group: a_group125
+
+# Write the names of your group members as a comma-separated list
+# within the square brackets.
+members: [Haritha Pathrakadavil Hariharan,Anshana Kassim,Riya Kuruthukulangara Many,Mohammed Adheeb Pallathodi,Devanand Kalluvettukuzhiyil Satish Kumar]
+
+# Write your general topic.  
+topic: Vision Problems
+
+# Write your research question, following one of the three allowed templates.
+# Be sure your question is all on one line.
+RQ: Is there a correlation between prevalence rate of vision problems and age?
+
+# Write your independent and dependent variables.  These should be the
+# column names where these variables are found in your dataset's CSV
+# file.
+independent-var: age
+dependent-var: prevalence_rate
+
+# Write the null hypothesis for your research question, again ensuring it is all on one line.
+null-hypothesis: There is no correlation between prevalence rate of vision problems and age.
+
+# Write the alternative hypothesis for your research question, again ensuring it is all on one line.
+alt-hypothesis: There is a correlation between prevalence rate of vision problems and age.
+
+# Write the dataset URL.  Be sure it has the allowed hostname.
+dataset-url: "https://data.world/datacrunch/prevalence-of-vision-problems-in-the-u-s"
+
+# Paste the output of loading your dataset into R, and executing the
+# colnames() function, into the space below the `columns: |` line.
+# Put two spaces *before* every line you pasted.
+columns: |
+  > d <- read_csv("Prevelance_of_Eye_Diseases_in_US.csv")
+  > colnames(d)
+    [1] "state"           "vision_problem"  "race"            "sex"            
+    [5] "age"             "number_of_cases" "prevalence_rate" "population"
